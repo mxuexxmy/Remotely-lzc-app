@@ -1,0 +1,32 @@
+{
+  "name": "Remotely",
+  "package": "xyz.mxue.remotely",
+  "description": "Remotely 是一个流畅的远程控制、远程脚本和丰富的自动完成功能，可以最大限度地提高您的 IT 支持效率。Remotely 客户端由两部分组成：服务和远程控制。",
+  "homepage": "https://github.com/immense/Remotely",
+  "author": "immense",
+  "app_features": [
+    "background_task"
+  ],
+  "subdomain": "remotely",
+  "version": "0.0.1",
+  "iconPath": "lzc-app-icon.png",
+  "composePath": "docker-compose.yml",
+  "unsupported_platforms": [],
+  "lastRouteType": "from_compose",
+  "port_mappings": {
+    "remotely_5371_5000": {
+      "use": true,
+      "type": "http",
+      "path": "/",
+      "targetPath": "/"
+    }
+  },
+  "image_immybot_remotely_latest": {
+    "originalImage": "immybot/remotely:latest",
+    "pushTarget": "lazycat",
+    "newImageName": "registry.lazycat.cloud/mxuexxmy/immybot/remotely:9bdff2d8f7a99267",
+    "timestamp": "2025-04-14T13:58:11.806Z"
+  },
+  "remotely_volume_/app/AppData_action": "emptyDir",
+  "remotely_volume_/app/AppData_location": "app_data"
+}

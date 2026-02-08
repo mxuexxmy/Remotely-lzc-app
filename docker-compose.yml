@@ -1,0 +1,11 @@
+services:
+  remotely:
+    image: immybot/remotely:latest
+    container_name: remotely
+    environment:
+      - Remotely_ApplicationOptions__DbProvider=SQLite
+      - ASPNETCORE_ENVIRONMENT=Production
+    ports:
+      - "5371:5000"
+    volumes:
+      - /volume1/docker/remotely:/app/AppData

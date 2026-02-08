@@ -1,0 +1,25 @@
+lzc-sdk-version: "0.1"
+name: Remotely
+package: xyz.mxue.remotely
+version: 0.0.1
+description: Remotely 是一个流畅的远程控制、远程脚本和丰富的自动完成功能，可以最大限度地提高您的 IT 支持效率。Remotely
+  客户端由两部分组成：服务和远程控制。
+homepage: https://github.com/immense/Remotely
+author: immense
+application:
+  subdomain: remotely
+  background_task: true
+  multi_instance: false
+  gpu_accel: false
+  kvm_accel: false
+  usb_accel: false
+  routes:
+    - /=http://remotely.xyz.mxue.remotely.lzcapp:5000/
+services:
+  remotely:
+    image: registry.lazycat.cloud/mxuexxmy/immybot/remotely:9bdff2d8f7a99267
+    environment:
+      - Remotely_ApplicationOptions__DbProvider=SQLite
+      - ASPNETCORE_ENVIRONMENT=Production
+    binds:
+      - /lzcapp/var/AppData:/app/AppData
